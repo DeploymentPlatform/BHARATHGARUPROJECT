@@ -922,72 +922,7 @@ footer {
   transform: translateX(5px);
 }
 
-/* Founder Highlight Component (Home) */
-.founder-highlight-card {
-  display: grid;
-  grid-template-columns: 0.8fr 1.2fr;
-  gap: 4rem;
-  align-items: center;
-}
 
-.founder-img-frame {
-  position: relative;
-  border-radius: 8px;
-  overflow: hidden;
-  border: 1px solid var(--border-color);
-  aspect-ratio: 4/5;
-  background-color: var(--bg-dark-secondary);
-}
-
-.founder-img-frame img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: var(--transition-smooth);
-}
-
-.founder-img-frame:hover img {
-  transform: scale(1.05);
-}
-
-.founder-img-frame::after {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(to top, rgba(7, 15, 25, 0.8) 0%, transparent 40%);
-  pointer-events: none;
-}
-
-.founder-badge {
-  background-color: rgba(0, 229, 255, 0.08);
-  color: var(--accent-color);
-  padding: 0.35rem 0.85rem;
-  border-radius: 50px;
-  font-size: 0.85rem;
-  font-weight: 600;
-  display: inline-block;
-  margin-bottom: 1rem;
-  border: 1px solid rgba(0, 229, 255, 0.15);
-}
-
-.founder-name {
-  font-size: 2.25rem;
-  margin-bottom: 0.5rem;
-}
-
-.founder-title-text {
-  font-size: 1.1rem;
-  color: var(--accent-color);
-  margin-bottom: 1.5rem;
-}
-
-.founder-intro-para {
-  color: var(--text-muted);
-  margin-bottom: 2rem;
-}
 
 /* Achievements strip */
 .achievements-strip {
@@ -1030,7 +965,7 @@ footer {
 
 .brands-grid {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 1.5rem;
   width: 100%;
   margin-bottom: 2rem;
@@ -1252,81 +1187,7 @@ footer {
   color: var(--accent-color);
 }
 
-/* 3. FOUNDER PAGE STYLING */
-.founder-profile-grid {
-  display: grid;
-  grid-template-columns: 1fr 1.5fr;
-  gap: 5rem;
-  align-items: flex-start;
-}
 
-.founder-sticky-card {
-  position: sticky;
-  top: 110px;
-}
-
-.founder-main-photo {
-  border-radius: 8px;
-  overflow: hidden;
-  border: 1px solid var(--border-color);
-  margin-bottom: 2rem;
-  box-shadow: var(--shadow-premium);
-  aspect-ratio: 4/5;
-  background-color: var(--bg-dark-secondary);
-}
-
-.founder-main-photo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.founder-quick-info {
-  background: var(--glass-bg);
-  border: 1px solid var(--glass-border);
-  padding: 1.5rem;
-  border-radius: 4px;
-}
-
-.info-row {
-  display: flex;
-  justify-content: space-between;
-  padding: 0.75rem 0;
-  border-bottom: 1px solid var(--border-color);
-  font-size: 0.9rem;
-}
-
-.info-row:last-child {
-  border-bottom: none;
-}
-
-.info-label {
-  color: var(--text-muted);
-}
-
-.info-val {
-  font-weight: 600;
-}
-
-.biography-section h2 {
-  font-size: 2rem;
-  margin-bottom: 1.5rem;
-  border-left: 3px solid var(--accent-color);
-  padding-left: 1rem;
-}
-
-.biography-section p {
-  color: var(--text-muted);
-  margin-bottom: 1.5rem;
-  font-size: 1.05rem;
-}
-
-.founder-highlights-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.5rem;
-  margin: 3rem 0;
-}
 
 .highlight-box {
   background: var(--glass-bg);
@@ -1584,7 +1445,7 @@ footer {
 /* Solar process roadmap grid */
 .roadmap-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 2rem;
   position: relative;
 }
@@ -1763,12 +1624,15 @@ footer {
 }
 
 .clients-list-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 1.5rem;
 }
 
 .client-logo-tile {
+  flex: 0 1 calc(25% - 1.15rem);
+  min-width: 180px;
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0.01) 100%);
   border: 1px solid var(--border-color);
   border-radius: 6px;
@@ -1923,10 +1787,17 @@ footer {
     grid-template-columns: 1fr;
   }
   .achievements-grid {
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+  .achievements-grid .stat-card {
+    flex: 0 1 calc(33.333% - 1.5rem);
+    min-width: 140px;
   }
   .brands-grid {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(5, 1fr);
   }
   .products-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -1934,8 +1805,8 @@ footer {
   .roadmap-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-  .clients-list-grid {
-    grid-template-columns: repeat(3, 1fr);
+  .client-logo-tile {
+    flex: 0 1 calc(33.333% - 1rem);
   }
 }
 
@@ -1969,7 +1840,7 @@ footer {
   }
   
   .brands-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(5, 1fr);
     gap: 1.25rem;
   }
   
@@ -2051,17 +1922,7 @@ footer {
     gap: 3rem;
   }
   
-  /* Founder highlight adjustments */
-  .founder-highlight-card {
-    grid-template-columns: 1fr;
-    gap: 3rem;
-  }
-  
-  .founder-img-frame {
-    max-width: 350px;
-    margin: 0 auto;
-  }
-  
+
   /* Timeline adjustments */
   .timeline-container::before {
     left: 1.5rem;
@@ -2095,25 +1956,7 @@ footer {
     text-align: center;
   }
   
-  /* Founder page adjustments */
-  .founder-profile-grid {
-    grid-template-columns: 1fr;
-    gap: 3rem;
-  }
-  
-  .founder-sticky-card {
-    position: static;
-  }
-  
-  .founder-main-photo {
-    max-width: 350px;
-    margin: 0 auto 2rem auto;
-  }
-  
-  .founder-highlights-grid {
-    grid-template-columns: 1fr;
-  }
-  
+
   /* Solution page adjustments */
   .transformer-info-layout {
     grid-template-columns: 1fr;
@@ -2185,8 +2028,8 @@ footer {
     grid-template-columns: 1fr;
   }
   
-  .clients-list-grid {
-    grid-template-columns: repeat(2, 1fr);
+  .client-logo-tile {
+    flex: 0 1 calc(50% - 0.75rem);
   }
   
   .brands-grid {
