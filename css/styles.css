@@ -974,8 +974,8 @@ footer {
 .brand-tile {
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0.01) 100%);
   border: 1px solid var(--border-color);
-  border-radius: 6px;
-  padding: 1.5rem 1rem;
+  border-radius: 8px;
+  padding: 1.25rem 1rem;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -996,6 +996,11 @@ footer {
   max-width: 100%;
   max-height: 100%;
   object-fit: contain;
+  background: #ffffff;
+  border-radius: 4px;
+  padding: 0.75rem 1.25rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: var(--transition-smooth);
 }
 
 .brand-tile:hover {
@@ -1004,6 +1009,10 @@ footer {
   color: var(--text-light);
   background: linear-gradient(135deg, rgba(0, 229, 255, 0.08) 0%, rgba(0, 229, 255, 0.02) 100%);
   box-shadow: 0 10px 20px rgba(0, 229, 255, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.brand-tile:hover .brand-logo-img {
+  box-shadow: 0 4px 14px rgba(0, 229, 255, 0.25);
 }
 
 .bni-member-badge {
