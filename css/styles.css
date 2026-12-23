@@ -1024,10 +1024,14 @@ footer {
 }
 
 .bni-logo-img {
-  height: 52px;
+  height: 64px;
   width: auto;
   display: inline-block;
   vertical-align: middle;
+  background: #ffffff;
+  padding: 4px 6px;
+  border-radius: 6px;
+  box-sizing: border-box;
 }
 
 .brand-disclaimer {
